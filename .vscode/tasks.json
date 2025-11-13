@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Servir portfolio con servidor local",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"http.server",
+				"8000",
+				"--directory",
+				"c:\\Users\\Cami\\Videos\\escenario-portafolio-N-main\\escenario-portafolio-N-main"
+			],
+			"isBackground": true
+		}
+	]
+}
